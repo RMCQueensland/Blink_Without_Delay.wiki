@@ -15,6 +15,8 @@ In this tutorial you will learn how to set up a similar timer.
 * 220 ohm resistor 
 # Circuit
 
+![](https://github.com/RMCQueensland/Blink_Without_Delay/blob/master/ExampleCircuit_bb.png)
+
 To build the circuit, connect one end of the resistor to pin 13 of the board. Connect the long leg of the LED (the positive leg, called the anode) to the other end of the resistor. Connect the short leg of the LED (the negative leg, called the cathode) to the board GND, as shown in the diagram above and the schematic below.
 
 Most Arduino and Genuino boards already have an LED attached to pin 13 on the board itself. If you run this example with no hardware attached, you should see that LED blink.
@@ -22,8 +24,9 @@ Most Arduino and Genuino boards already have an LED attached to pin 13 on the bo
 # Schematic
 click the image to enlarge
 
+![](https://github.com/RMCQueensland/Blink_Without_Delay/blob/master/ExampleCircuit_sch.png)
 
-image developed using Fritzing. For more circuit examples, see the Fritzing project page
+Image developed using Fritzing. For more circuit examples, see the Fritzing project page
 
 After you build the circuit plug your board into your computer, start the Arduino Software (IDE), and enter the code below.
 
